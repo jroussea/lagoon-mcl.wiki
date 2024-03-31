@@ -16,6 +16,5 @@ LAGOON-MCL is a FAIR pipeline that uses [Nextflow](https://www.nextflow.io/) as 
 
 ## Pipeline
 <div align="center">
-
-  <img src="docs/images/pipeline.jpg" height="500">
+  <img src="docs/images/pipeline.jpg">
 </div>
