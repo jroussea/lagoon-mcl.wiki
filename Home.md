@@ -15,5 +15,7 @@ LAGOON-MCL is a FAIR pipeline that uses [Nextflow](https://www.nextflow.io/) as 
 * Markov CLustering algorithm version 22-282
 
 ## Pipeline
+<div align="center">
 
-<a target="_blank" href="https://github.com/jroussea/LAGOON-MCL" class="pipeline"><img src="images/pipeline.jpg" alt="pipeline" /></a>
+  <img src="docs/images/pipeline.jpg" height="500">
+</div>
