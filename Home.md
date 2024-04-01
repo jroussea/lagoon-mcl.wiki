@@ -1,6 +1,4 @@
-# Welcome to the LAGOON-MCL wiki!
-
-## Introduction
+# Introduction
 
 LArGe cOmparative Omics Networks (LAGOON) Markov CLustering algorithm (MCL) is developed by the [Atelier de BioInformatique](https://bioinfo.mnhn.fr/abi/presentation.EN.html) team of the [Institute of Systematics, Evolution, Biodiversity - UMR 7205](https://isyeb.mnhn.fr/en) ([National Museum of Natural History](https://www.mnhn.fr/en), Paris, France).
 
@@ -14,6 +12,6 @@ LAGOON-MCL is a FAIR pipeline that uses [Nextflow](https://www.nextflow.io/) as 
 * SeqKit version 2.6.1
 * Markov CLustering algorithm version 22-282
 
-## Pipeline
+# Pipeline
 
 ![pipeline](https://github.com/jroussea/LAGOON-MCL/blob/main/docs/images/pipeline.jpg?raw=true)
