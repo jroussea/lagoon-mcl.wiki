@@ -8,4 +8,4 @@ LAGOON-MCL then links the annotations (e.g. functional, taxonomic, etc.) of the 
 
 # Pipeline
 
-![](https://github.com/jroussea/lagoon-mcl/blob/main/assets/pipeline.svg)
+![](https://github.com/jroussea/lagoon-mcl/blob/dev/assets/pipeline.svg)
