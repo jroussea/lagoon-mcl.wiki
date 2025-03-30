@@ -1,16 +1,10 @@
-# Introduction
+# Presentation
 
-LArGe cOmparative Omics Networks (LAGOON) Markov CLustering algorithm (MCL) is developed by the [Atelier de BioInformatique](https://bioinfo.mnhn.fr/abi/presentation.EN.html) team of the [Institute of Systematics, Evolution, Biodiversity - UMR 7205](https://isyeb.mnhn.fr/en) ([National Museum of Natural History](https://www.mnhn.fr/en), Paris, France).
+LAGOON-MCL has been designed to process large sets of protein sequences and their annotations using sequence similarity networks and clustering, while requiring as few resources as possible (CPUs and RAM) for each process.
 
-LAGOON-MCL is a new version of [LAGOON](https://github.com/Dylkln/LAGOON.git) developed by Dylan Klein.
+Sequence similarity networks (or graphs) can be used to visualize the relationships between proteins. We can then apply graph clustering algorithms to build protein clusters. Because of the relationship that exists between proteins (similarity), the resulting clusters can be putative protein families, i.e. clusters made up of sequences with a similar function. LAGOON-MCL builds clusters in two steps (1) pairwise alignment of all sequences with [Dimond BLASTp](https://github.com/bbuchfink/diamond/wiki), construction of the SSN, (2) clustering of the network with [Markov CLustering algorithm](https://micans.org/mcl/).
 
-LAGOON-MCL is a FAIR pipeline that uses [Nextflow](https://www.nextflow.io/) as a workflow manager. The objective of this pipeline is to be able to construct Putative Protein Family (clusters) using [Markov CLustering algorithm](https://github.com/micans/mcl) and pairwise alignments obtained with [Diamond](https://github.com/bbuchfink/diamond).
-
-* Nextflow version 23.10.0.5889
-* Singularity version 4.1.0
-* Diamond version 2.1.8
-* SeqKit version 2.6.1
-* Markov CLustering algorithm version 22-282
+LAGOON-MCL then links the annotations (e.g. functional, taxonomic, etc.) of the sequences to the clusters. A homogeneity score is calculated (more information [here](./output.qmd#homogeneity-score)). This is an indication of the consistency of annotations within a cluster. For this, annotations can either be supplied by the user or determined by the pipeline using the [Pfam](https://www.ebi.ac.uk/interpro/download/Pfam/) database.
 
 # Pipeline
 
