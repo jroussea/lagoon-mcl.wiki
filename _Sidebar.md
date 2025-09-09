@@ -7,7 +7,6 @@
 * [6. Input files](https://github.com/jroussea/lagoon-mcl/wiki/6.-Input-files)
 * [7. Output files](https://github.com/jroussea/lagoon-mcl/wiki/7.-Output-files)
 * [8. Benchmarks](https://github.com/jroussea/lagoon-mcl/wiki/8.-Benchmarks)
-
 <!-- [Home](./Home.md)
 * [1. Usage](./1.-Usage.md)
 * [2. Command line option](./2.-Command-line-option.md)
@@ -15,5 +14,5 @@
 * [4. Database](./4.-Database.md)
 * [5. Indices](./5.-Indices.md)
 * [6. Input files](./6.-Input-files.md)
-* [7. Output files](./7.-Output-files.md) -->
-* [8. Benchmarks](./8.-Benchmarks.md)
+* [7. Output files](./7.-Output-files.md) 
+* [8. Benchmarks](./8.-Benchmarks.md) -->
